@@ -22,12 +22,6 @@ features:
     details: 常用的开发工具, vscode ,sublime ,jetbrains, git, android studio , shell
 ---
 
-## 技术博客
-
-- vue3: https://pengqinping.github.io/vue3-source-blog/index.html
-- css: https://pengqinping.github.io/css-concept-course/
-- react: https://pengqinping.github.io/react-blog/index.html
-
 ## 关于我
 
 <!--@include: about-me.md-->
