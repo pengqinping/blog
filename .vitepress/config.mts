@@ -27,10 +27,7 @@ export default defineConfig({
     sidebar: sides,
     outline: [0, 3],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/pengqinping/blog' },
-      { icon: 'github', link: 'https://pengqinping.github.io/vue3-source-blog/index.html' },
-      { icon: 'github', link: 'https://pengqinping.github.io/css-concept-course/' },
-      { icon: 'github', link: 'https://pengqinping.github.io/react-blog/index.html' }
+      { icon: 'github', link: 'https://github.com/pengqinping/blog' }
     ],
 
     search: {
