@@ -12,9 +12,10 @@ const navs: Array<DefaultTheme.NavItem> = [
         activeMatch: '/android/'
     },
     {
-        text: 'JS·TS',
-        link: '/Js-Ts/00-导读-知识地图与学习方法.md',
-        activeMatch: '/Js-Ts/'
+        text: 'JS·TS / Web',
+        link: 'https://pengqinping.github.io/js-ts-blog/index.html',
+        target: '_blank',
+        rel: 'noopener noreferrer'
     },
     {
         text: 'Vue 3',
@@ -23,14 +24,21 @@ const navs: Array<DefaultTheme.NavItem> = [
         rel: 'noopener noreferrer'
     },
     {
+        text: 'CSS',
+        link: 'https://pengqinping.github.io/css-concept-course/',
+        target: '_blank',
+        rel: 'noopener noreferrer'
+    },
+    {
+        text: 'React',
+        link: 'https://pengqinping.github.io/react-blog/index.html',
+        target: '_blank',
+        rel: 'noopener noreferrer'
+    },
+    {
         text: 'Agent',
         link: '/Agent/Noodle/noodle-上手实录.md',
         activeMatch: '/Agent/'
-    },
-    {
-        text: 'Web',
-        link: '/web/',
-        activeMatch: '/web/'
     },
     {
         text: 'Tools',
