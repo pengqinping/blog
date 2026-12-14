@@ -344,86 +344,6 @@ const getJsTsSide = (): Array<DefaultTheme.SidebarItem> => {
   ]
 }
 
-const getVue3Side = (): Array<DefaultTheme.SidebarItem> => {
-  return [
-    {
-      text: '总览',
-      base: '/Vue3/articles/',
-      items: [
-        {
-          text: '00 一张地图看懂全貌',
-          link: '00-vue3-架构全景.md'
-        }
-      ]
-    },
-    {
-      text: '响应式系统',
-      base: '/Vue3/articles/',
-      collapsed: true,
-      items: [
-        {
-          text: '01 Proxy 响应式的地基',
-          link: '01-reactive-proxy.md'
-        },
-        {
-          text: '02 effect 与依赖收集的心脏',
-          link: '02-effect-deps.md'
-        },
-        {
-          text: '03 ref/computed 缓存真相',
-          link: '03-ref-computed.md'
-        },
-        {
-          text: '04 watch 与调度器',
-          link: '04-watch-scheduler.md'
-        }
-      ]
-    },
-    {
-      text: '编译器与渲染器',
-      base: '/Vue3/articles/',
-      collapsed: true,
-      items: [
-        {
-          text: '05 编译器三步走：模板变函数',
-          link: '05-compiler-pipeline.md'
-        },
-        {
-          text: '06 patchFlag 与 Block',
-          link: '06-compile-optimize.md'
-        },
-        {
-          text: '07 渲染器 patch 全流程',
-          link: '07-renderer-patch.md'
-        },
-        {
-          text: '08 diff 算法与最长递增子序列',
-          link: '08-diff-lis.md'
-        }
-      ]
-    },
-    {
-      text: '组件与收官',
-      base: '/Vue3/articles/',
-      collapsed: true,
-      items: [
-        {
-          text: '09 setup 与生命周期的真相',
-          link: '09-component-lifecycle.md'
-        },
-        {
-          text: '10 KeepAlive LRU 缓存',
-          link: '10-built-in-components.md'
-        },
-        {
-          text: '11 性能优化清单与面试考点汇总',
-          link: '11-performance-summary.md'
-        }
-      ]
-    }
-  ]
-}
-
 const getAgentSide = (): Array<DefaultTheme.SidebarItem> => {
   return [
     {
@@ -445,7 +365,6 @@ const sides: DefaultTheme.SidebarMulti = {
   '/tools/': getToolsSide(),
   '/AndroidSystem/': getAndroidSystemSide(),
   '/Js-Ts/': getJsTsSide(),
-  '/Vue3/': getVue3Side(),
   '/Agent/': getAgentSide()
 }
 

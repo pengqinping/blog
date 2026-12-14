@@ -18,8 +18,9 @@ const navs: Array<DefaultTheme.NavItem> = [
     },
     {
         text: 'Vue 3',
-        link: '/Vue3/articles/00-vue3-架构全景.md',
-        activeMatch: '/Vue3/'
+        link: 'https://pengqinping.github.io/vue3-source-blog/index.html',
+        target: '_blank',
+        rel: 'noopener noreferrer'
     },
     {
         text: 'Agent',
