@@ -281,69 +281,6 @@ const getAndroidSystemSide = (): Array<DefaultTheme.SidebarItem> => {
   ]
 }
 
-const getJsTsSide = (): Array<DefaultTheme.SidebarItem> => {
-  return [
-    {
-      text: 'JS·TS 深入系列',
-      base: '/Js-Ts/',
-      items: [
-        {
-          text: '00 导读与知识地图',
-          link: '00-导读-知识地图与学习方法.md'
-        },
-        {
-          text: '01 执行上下文与调用栈',
-          link: '01-执行上下文与调用栈.md'
-        },
-        {
-          text: '02 事件循环与宏微任务',
-          link: '02-事件循环与宏微任务.md'
-        },
-        {
-          text: '03 闭包的底层实现与内存模型',
-          link: '03-闭包的底层实现与内存模型.md'
-        },
-        {
-          text: '04 原型链与继承',
-          link: '04-原型链与继承.md'
-        },
-        {
-          text: '05 this 绑定与手写 call/apply/bind',
-          link: '05-this绑定与手写call-apply-bind.md'
-        },
-        {
-          text: '06 手写 Promise 源码',
-          link: '06-手写Promise源码.md'
-        },
-        {
-          text: '07 async/await 与生成器原理',
-          link: '07-async-await与生成器原理.md'
-        },
-        {
-          text: '08 手写高频工具函数',
-          link: '08-手写高频工具函数.md'
-        },
-        {
-          text: '09 TS 类型系统与工具类型源码',
-          link: '09-TS类型系统与工具类型源码.md'
-        },
-        {
-          text: '10 类型体操方法论',
-          link: '10-类型体操方法论.md'
-        },
-        {
-          text: '11 TS 编译器架构',
-          link: '11-TS编译器架构.md'
-        },
-        {
-          text: '12 面试题精编与知识收束',
-          link: '12-面试题精编与知识收束.md'
-        }
-      ]
-    }
-  ]
-}
-
 const getAgentSide = (): Array<DefaultTheme.SidebarItem> => {
   return [
     {
@@ -364,7 +301,6 @@ const sides: DefaultTheme.SidebarMulti = {
   '/web/': getWebSide(),
   '/tools/': getToolsSide(),
   '/AndroidSystem/': getAndroidSystemSide(),
-  '/Js-Ts/': getJsTsSide(),
   '/Agent/': getAgentSide()
 }
 

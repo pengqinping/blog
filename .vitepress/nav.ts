@@ -36,6 +36,18 @@ const navs: Array<DefaultTheme.NavItem> = [
         rel: 'noopener noreferrer'
     },
     {
+        text: 'Build',
+        link: 'https://pengqinping.github.io/Blog-build-system/index.html',
+        target: '_blank',
+        rel: 'noopener noreferrer'
+    },
+    {
+        text: 'AI',
+        link: 'https://pengqinping.github.io/Blog-ai/',
+        target: '_blank',
+        rel: 'noopener noreferrer'
+    },
+    {
         text: 'Agent',
         link: '/Agent/Noodle/noodle-上手实录.md',
         activeMatch: '/Agent/'
