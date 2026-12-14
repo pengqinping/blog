@@ -21,6 +21,11 @@ export default defineConfig({
   description: "Royal record coding",
 
   base: getBaseUrl(),
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${getBaseUrl()}favicon.svg` }],
+    ['link', { rel: 'alternate icon', type: 'image/x-icon', href: `${getBaseUrl()}favicon.ico` }],
+    ['link', { rel: 'apple-touch-icon', href: `${getBaseUrl()}apple-touch-icon.png` }]
+  ],
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: navs,
