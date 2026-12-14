@@ -36,6 +36,12 @@ const navs: Array<DefaultTheme.NavItem> = [
         rel: 'noopener noreferrer'
     },
     {
+        text: 'Go',
+        link: 'https://pengqinping.github.io/go-concept-course/',
+        target: '_blank',
+        rel: 'noopener noreferrer'
+    },
+    {
         text: 'Build',
         link: 'https://pengqinping.github.io/Blog-build-system/index.html',
         target: '_blank',
